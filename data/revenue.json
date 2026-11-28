@@ -539,6 +539,26 @@
       "investorSharePKR": 236930,
       "paymentStatus": "Received",
       "receiptUrl": ""
+    },
+    {
+      "id": "2026-10",
+      "month": "October 2026",
+      "fiscalYear": "2026-2027",
+      "adsRevenue": 10278.25,
+      "subscriptions": 1244.91,
+      "adjInvalidTraffic": 32.66,
+      "aitInMarketing": false,
+      "totalIncome": 11490.5,
+      "adsSpend": 8467.45,
+      "taxes": 502.65,
+      "totalMarketing": 8970.1,
+      "balance": 2520.4,
+      "investorShare": 756.12,
+      "pkrRate": 276.7,
+      "balancePKR": 697395,
+      "investorSharePKR": 209218,
+      "paymentStatus": "Received",
+      "receiptUrl": ""
     }
   ]
 }
